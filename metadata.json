@@ -1,0 +1,6 @@
+{
+  "name": "MSME Payment Rescue",
+  "description": "Voice-first multilingual B2B payment recovery and document discrepancy investigator for Indian MSMEs powered by Gemini multimodal extraction.",
+  "requestFramePermissions": ["microphone"],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
